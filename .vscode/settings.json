@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.ejs": "html",
+        "*.tcc": "cpp",
+        "*.ipp": "cpp",
+        "cmath": "cpp"
+    }
+}
